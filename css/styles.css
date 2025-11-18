@@ -1,0 +1,114 @@
+/* ==== ESTILOS GENERALES ==== */
+body {
+    background: linear-gradient(135deg, #1c1f26, #232a34, #1a1f24);
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+
+h1, h3 {
+    margin: 0;
+}
+
+.header {
+    text-align: center;
+    padding: 30px 10px;
+    background: linear-gradient(90deg, #00c3ff, #ffff1c);
+    color: black;
+    border-bottom: 4px solid #fff;
+}
+
+.main-container {
+    padding: 20px;
+}
+
+/* ==== TARJETAS ==== */
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 18px;
+    border-radius: 14px;
+    margin: 15px auto;
+    width: 80%;
+    text-align: center;
+    backdrop-filter: blur(8px);
+    border: 2px solid rgba(255,255,255,0.2);
+    transition: 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 20px #ffffff55;
+}
+
+/* Colores llamativos */
+.neon-blue { border-color: #00c3ff; box-shadow: 0 0 15px #00c3ff55; }
+.neon-pink { border-color: #ff2c96; box-shadow: 0 0 15px #ff2c9655; }
+.neon-green { border-color: #28ffbf; box-shadow: 0 0 15px #28ffbf55; }
+.neon-yellow { border-color: #ffe227; box-shadow: 0 0 15px #ffe22755; }
+.neon-orange { border-color: #ff9f1c; box-shadow: 0 0 15px #ff9f1c55; }
+.neon-purple { border-color: #bf00ff; box-shadow: 0 0 15px #bf00ff55; }
+
+.glow { animation: glowPulse 2s infinite alternate; }
+@keyframes glowPulse {
+    from { box-shadow: 0 0 5px #ff9f1c; }
+    to   { box-shadow: 0 0 25px #ff9f1c; }
+}
+
+/* Escala al pasar el mouse */
+.hover-scale:hover {
+    transform: scale(1.05);
+}
+
+/* Animación pulsante */
+.pulse {
+    animation: pulse 2s infinite;
+}
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.03); }
+    100% { transform: scale(1); }
+}
+
+/* ==== SECCIONES ==== */
+.section-title {
+    font-size: 1.4rem;
+    margin: 20px 0 10px;
+    text-align: center;
+    font-weight: bold;
+    color: #ffe227;
+    text-shadow: 0 0 10px #ffe227aa;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* ==== FLECHAS ANIMADAS ==== */
+.arrow {
+    margin: 20px auto;
+    width: 50px;
+    height: 50px;
+    border-bottom: 5px solid #fff;
+    border-right: 5px solid #fff;
+    transform: rotate(45deg);
+    animation: arrowBounce 1.2s infinite;
+}
+
+@keyframes arrowBounce {
+    0% { transform: translateY(0) rotate(45deg); }
+    50% { transform: translateY(8px) rotate(45deg); }
+    100% { transform: translateY(0) rotate(45deg); }
+}
+
+/* ==== FOOTER ==== */
+.footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    background: #111;
+    font-size: 0.8rem;
+    opacity: 0.8;
+}

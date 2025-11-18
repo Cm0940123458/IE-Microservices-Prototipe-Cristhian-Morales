@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arquitectura de Microservicios - Prototipo Interactivo</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>🔥 Prototipo Interactivo — Arquitectura de Microservicios</h1>
+    <p>Basado en Sildatke et al. (2023) – Sistema distribuido para generación automática de pipelines</p>
+</header>
+
+<main class="main-container">
+
+    <!-- Contenedor general -->
+    <section class="diagram-container">
+
+        <!-- Entrada -->
+        <div class="section-title">📥 Entrada</div>
+        <div class="card neon-blue">
+            <h3>Usuario / Upload</h3>
+            <p>Subida de documentos PDF o texto</p>
+        </div>
+
+        <div class="arrow"></div>
+
+        <!-- Procesamiento -->
+<div class="section-title">⚙️ Procesamiento</div>
+
+<div class="card big neon-pink pulse">
+    <h3>Document Processor</h3>
+    <p>Orquesta todo el flujo y asigna tareas a los microservicios según el tipo de documento.</p>
+</div>
+
+<div class="row">
+    <div class="card neon-green hover-scale">
+        <h3>Feature Detector Registry</h3>
+        <p>Detecta elementos del documento como tablas, imágenes o texto estructurado.</p>
+    </div>
+
+    <div class="card neon-green hover-scale">
+        <h3>Component Registry</h3>
+        <p>Administra los componentes disponibles para construir pipelines automáticos.</p>
+    </div>
+
+    <div class="card neon-green hover-scale">
+        <h3>Pipeline Generator</h3>
+        <p>Crea la secuencia de pasos necesaria para procesar el documento.</p>
+    </div>
+</div>
+
+<div class="row">
+    <div class="card neon-yellow hover-scale">
+        <h3>Converter</h3>
+        <p>Convierte el documento a un formato estándar compatible.</p>
+    </div>
+
+    <div class="card neon-yellow hover-scale">
+        <h3>Decomposer</h3>
+        <p>Divide el documento en secciones pequeñas y manejables.</p>
+    </div>
+
+    <div class="card neon-yellow hover-scale">
+        <h3>Extractor</h3>
+        <p>Extrae la información relevante de cada sección procesada.</p>
+    </div>
+</div>
+
+<div class="card neon-orange glow">
+    <h3>Pipeline Executor / Cache</h3>
+    <p>Ejecuta el pipeline generado y guarda resultados intermedios para acelerar el proceso.</p>
+</div>
+
+
+        <!-- Salida -->
+        <div class="section-title">📤 Salida</div>
+
+        <div class="row">
+            <div class="card neon-purple hover-scale">
+                <h3>Data Transfer Microservice</h3>
+                <p>Almacena el resultado</p>
+            </div>
+
+            <div class="card neon-purple hover-scale">
+                <h3>Extractor App (UI)</h3>
+                <p>Revisión manual</p>
+            </div>
+        </div>
+
+    </section>
+</main>
+
+<footer class="footer">
+    <p>⚡ Prototipo visual para fines académicos – HTML + CSS</p>
+</footer>
+
+</body>
+</html>
+
+
+# DOI: 10.1007/s42979-023-02256-4
